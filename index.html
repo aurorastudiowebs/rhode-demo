@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rhode — Unofficial Redesign Concept · AURORA STUDIO</title>
+  <meta name="description" content="An independent, unofficial e-commerce redesign concept inspired by Rhode skincare, created by AURORA STUDIO. Not affiliated with or endorsed by Rhode.">
+  <!-- Concept work: kept out of search indexes so it is never mistaken for the real store. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#4A1222">
+  <meta property="og:title" content="Rhode — Unofficial Redesign Concept by AURORA STUDIO">
+  <meta property="og:description" content="Independent portfolio concept. Not affiliated with Rhode.">
+  <meta property="og:type" content="website">
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="ro" href="./">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Instrument+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css?v=7">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <div class="concept-bar" role="note">
+    <p><span data-i18n-html="bar.html"><strong>Unofficial redesign concept</strong> — not affiliated with or endorsed by Rhode.</span> <a href="#/concept" data-i18n="bar.link">About this concept</a></p>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="site-header__inner">
+      <div class="header-left">
+        <button class="icon-btn menu-toggle" type="button" aria-controls="menu" aria-expanded="false" data-open="menu" data-i18n-attr="aria-label:nav.menuOpen" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg>
+        </button>
+        <nav class="primary-nav" data-i18n-attr="aria-label:nav.primary" aria-label="Primary">
+          <a href="#/shop" data-nav="shop" data-i18n="nav.shopAll">Shop All</a>
+          <a href="#/shop?cat=skin" data-nav="skin" data-cat-label="skin">Skin</a>
+          <a href="#/shop?cat=lip" data-nav="lip" data-cat-label="lip">Lip</a>
+          <a href="#/shop?cat=cheek" data-nav="cheek" data-cat-label="cheek">Cheek</a>
+          <a href="#/shop?cat=sets" data-nav="sets" data-cat-label="sets">Sets</a>
+        </nav>
+      </div>
+      <a class="wordmark" href="#/" data-i18n-attr="aria-label:nav.home" aria-label="Rhode concept — home">rhode<sup>Concept</sup></a>
+      <div class="header-actions">
+        <div class="cur" data-cur-wrap>
+          <button type="button" class="cur__btn" data-cur-toggle aria-expanded="false" aria-haspopup="true" aria-label="Currency: MDL. Change currency">
+            <span data-cur-current>MDL</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg>
+          </button>
+          <div class="cur__menu" data-cur-menu role="group" data-i18n-attr="aria-label:cur.label" aria-label="Currency" hidden>
+            <p class="cur__title" data-i18n="cur.label">Currency</p>
+            <button type="button" data-currency="MDL" aria-pressed="true"><span class="cur__sym" aria-hidden="true">L</span><span class="cur__code">MDL</span><span class="cur__name" data-cur-name="MDL">Moldovan Leu</span></button>
+            <button type="button" data-currency="EUR" aria-pressed="false"><span class="cur__sym" aria-hidden="true">€</span><span class="cur__code">EUR</span><span class="cur__name" data-cur-name="EUR">Euro</span></button>
+            <button type="button" data-currency="USD" aria-pressed="false"><span class="cur__sym" aria-hidden="true">$</span><span class="cur__code">USD</span><span class="cur__name" data-cur-name="USD">US Dollar</span></button>
+            <p class="cur__note" data-cur-rates></p>
+          </div>
+        </div>
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Language">
+          <button type="button" data-lang="en" lang="en" aria-pressed="true" title="English">EN</button>
+          <button type="button" data-lang="ro" lang="ro" aria-pressed="false" title="Română">RO</button>
+        </div>
+        <button class="icon-btn" type="button" aria-controls="search" aria-expanded="false" data-open="search" data-i18n-attr="aria-label:nav.search" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        </button>
+        <a class="icon-btn" href="#/wishlist" data-i18n-attr="aria-label:nav.wishlist" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.5 2.4C19.5 15.4 12 20 12 20Z"/></svg>
+          <span class="count" data-count="wish" hidden>0</span>
+        </a>
+        <button class="icon-btn" type="button" aria-controls="cart" aria-expanded="false" data-open="cart" aria-label="Open bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2L5 8Z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+          <span class="count" data-count="cart" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="app" class="route"></div>
+    <noscript><p class="noscript">This concept store needs JavaScript to browse products. · Acest magazin-concept are nevoie de JavaScript.</p></noscript>
+  </main>
+
+  <footer class="site-footer grain">
+    <div class="site-footer__top">
+      <div class="footer-brand">
+        <p class="wordmark wordmark--lg">rhode<sup>Concept</sup></p>
+        <p class="footer-note" data-i18n="footer.note">An independent, unofficial redesign concept created by AURORA STUDIO for portfolio purposes. Not affiliated with, endorsed by or connected to Rhode or its owners. No products can be purchased here.</p>
+      </div>
+      <nav class="footer-col" data-i18n-attr="aria-label:footer.shop" aria-label="Shop">
+        <h2 data-i18n="footer.shop">Shop</h2>
+        <a href="#/shop?cat=skin" data-cat-label="skin">Skin</a>
+        <a href="#/shop?cat=lip" data-cat-label="lip">Lip</a>
+        <a href="#/shop?cat=cheek" data-cat-label="cheek">Cheek</a>
+        <a href="#/shop?cat=sets" data-cat-label="sets">Sets</a>
+        <a href="#/shop?cat=accessories" data-cat-label="accessories">Accessories</a>
+      </nav>
+      <nav class="footer-col" data-i18n-attr="aria-label:footer.concept" aria-label="Concept">
+        <h2 data-i18n="footer.concept">Concept</h2>
+        <a href="#/concept" data-i18n="footer.about">About This Redesign</a>
+        <a href="#/wishlist" data-i18n="nav.wishlist">Wishlist</a>
+        <button type="button" class="link-btn" data-open="cart" data-i18n="footer.bag">Your Bag</button>
+        <button type="button" class="link-btn" data-open="search" data-i18n="footer.search">Search</button>
+      </nav>
+      <div class="footer-col">
+        <h2 data-i18n="lang.label">Language</h2>
+        <div class="lang-switch lang-switch--footer" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Language">
+          <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+          <button type="button" data-lang="ro" lang="ro" aria-pressed="false">Română</button>
+        </div>
+        <h2 class="footer-sub" data-i18n="cur.label">Currency</h2>
+        <div class="lang-switch lang-switch--footer" role="group" data-i18n-attr="aria-label:cur.label" aria-label="Currency">
+          <button type="button" data-currency="MDL" aria-pressed="true">MDL</button>
+          <button type="button" data-currency="EUR" aria-pressed="false">EUR</button>
+          <button type="button" data-currency="USD" aria-pressed="false">USD</button>
+        </div>
+        <p class="footer-rates" data-cur-rates></p>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p data-i18n-html="footer.credit">Concept &amp; design by <strong>AURORA STUDIO</strong>, 2026.</p>
+      <p data-i18n="footer.photo">Product illustrations are original. Editorial photography via Unsplash.</p>
+      <a href="#top" class="back-top" data-i18n="footer.top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Search -->
+  <div class="search" id="search" role="dialog" aria-modal="true" data-i18n-attr="aria-label:search.label" aria-label="Search products" hidden>
+    <div class="search__panel">
+      <form class="search__form" role="search" data-search-form>
+        <label for="search-input" class="visually-hidden" data-i18n="search.label">Search products</label>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="search-input" type="search" autocomplete="off" data-i18n-attr="placeholder:search.placeholder" placeholder="Search Glazing Fluid, Lip Tint, Blush…" data-search-input>
+        <button type="button" class="text-btn" data-close data-i18n="common.close">Close</button>
+      </form>
+      <div class="search__body" data-search-results aria-live="polite"></div>
+    </div>
+    <div class="scrim" data-close></div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div class="menu" id="menu" role="dialog" aria-modal="true" data-i18n-attr="aria-label:menu.label" aria-label="Menu" hidden>
+    <div class="menu__panel grain">
+      <div class="menu__head">
+        <span class="wordmark">rhode<sup>Concept</sup></span>
+        <button type="button" class="icon-btn" data-close data-i18n-attr="aria-label:nav.menuClose" aria-label="Close menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <nav class="menu__nav" data-i18n-attr="aria-label:menu.label" aria-label="Menu">
+        <a href="#/shop" data-i18n="nav.shopAll">Shop All</a>
+        <a href="#/shop?cat=skin" data-cat-label="skin">Skin</a>
+        <a href="#/shop?cat=lip" data-cat-label="lip">Lip</a>
+        <a href="#/shop?cat=cheek" data-cat-label="cheek">Cheek</a>
+        <a href="#/shop?cat=sets" data-cat-label="sets">Sets</a>
+        <a href="#/shop?cat=accessories" data-cat-label="accessories">Accessories</a>
+      </nav>
+      <div class="menu__foot">
+        <div class="menu__prefs">
+          <div>
+            <p class="menu__label" data-i18n="lang.label">Language</p>
+            <div class="lang-switch lang-switch--menu" role="group" data-i18n-attr="aria-label:lang.label" aria-label="Language">
+              <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+              <button type="button" data-lang="ro" lang="ro" aria-pressed="false">Română</button>
+            </div>
+          </div>
+          <div>
+            <p class="menu__label" data-i18n="cur.label">Currency</p>
+            <div class="lang-switch lang-switch--menu" role="group" data-i18n-attr="aria-label:cur.label" aria-label="Currency">
+              <button type="button" data-currency="MDL" aria-pressed="true">MDL</button>
+              <button type="button" data-currency="EUR" aria-pressed="false">EUR</button>
+              <button type="button" data-currency="USD" aria-pressed="false">USD</button>
+            </div>
+          </div>
+        </div>
+        <a href="#/wishlist" data-i18n="menu.wishlist">Wishlist</a>
+        <a href="#/concept" data-i18n="menu.about">About This Concept</a>
+        <p data-i18n="menu.note">Unofficial redesign by AURORA STUDIO. Not affiliated with Rhode.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bag -->
+  <aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <div class="scrim" data-close></div>
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <h2 id="cart-title"><span data-i18n="cart.title">Your Bag</span> <span class="drawer__count" data-cart-title-count></span></h2>
+        <button type="button" class="icon-btn" data-close data-i18n-attr="aria-label:cart.close" aria-label="Close bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="drawer__body" data-cart-body></div>
+      <div class="drawer__foot" data-cart-foot></div>
+    </div>
+  </aside>
+
+  <!-- Checkout (simulated) -->
+  <div class="modal" id="checkout" role="dialog" aria-modal="true" aria-labelledby="checkout-title" hidden>
+    <div class="scrim" data-close></div>
+    <div class="modal__panel" data-checkout-body></div>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+
+  <script src="assets/js/i18n.js?v=7" defer></script>
+  <script src="assets/js/data.js?v=7" defer></script>
+  <script src="assets/js/render.js?v=7" defer></script>
+  <script src="assets/js/app.js?v=7" defer></script>
+</body>
+</html>
